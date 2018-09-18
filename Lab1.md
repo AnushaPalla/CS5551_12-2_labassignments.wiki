@@ -46,7 +46,7 @@ created app id for facebook in facebook for developers  website
 
 **Contribution**
 
-![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab1/documentation/Contribution%20lab%201.JPG)
+![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/5679a3115d47f0dc7e2cfdd6443c27a1b7dffebd/Capture.JPG)
 **Class Diagram for school library system**
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab1/documentation/Library%20(1).png)
