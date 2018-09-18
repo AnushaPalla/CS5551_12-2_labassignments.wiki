@@ -40,4 +40,10 @@ created app id for facebook in facebook for developers  website
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab1/documentation/output%20lab%201.JPG)
 
+**Jslint**
 
+![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab1/documentation/Jslint%20lab1.JPG)
+
+**Contribution**
+
+https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab1/documentation/Contribution%20lab%201.JPG
