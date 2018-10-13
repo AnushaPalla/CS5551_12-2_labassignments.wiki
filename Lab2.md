@@ -23,25 +23,33 @@ IONIC:
 
 QRCode:
 
+Here when user enter some data it generates the qr code for that particulat text.
+
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/qrcode.JPG)
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/qr1.JPG)
 
 Login and registration pages
 
+Here the user first needs to register and then login with the credentials.The user details are stored using firebase.
+
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/login-register.JPG)
 
-Cordova plugins: The camera cordova plugin is added
+Cordova plugins: The camera cordova plugin is added.
+
+Here i have added few pulgins to my application like camera,splashscreen,video,barcodescanner plugins.
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/plugins.JPG)
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/screenshot.JPG)
 
-This below snippet contains the firebase api key and other credentials.
+This below snippet contains the firebase api key and other credentials.The firebase account is created in firebase developers account.Create a project and under that project we will get firebase credentails.
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/firebasecredtls.JPG)
 
 Video:
+
+Here based on the search item the videos are retrived from the api metioned below. The videos are retrieved using http get request, this http get request is used to fetch the remote data from server 
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/video.JPG)
 
