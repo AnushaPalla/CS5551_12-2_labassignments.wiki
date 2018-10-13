@@ -69,3 +69,13 @@ Andriod code and output snippets
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/Screenshot%20(9).png)
 
+**contribution Chart**
+
+![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/lab2/Documentation/Contribution.JPG)
+
+**Youtube Links**
+
+Ionic : https://youtu.be/ptvz5AI8ZJs
+
+Andriod :https://youtu.be/u8Iv_QQdqgw
+
