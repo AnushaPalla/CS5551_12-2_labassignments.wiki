@@ -34,11 +34,15 @@ When we create , update and delete certain data the popup fields notifies the in
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/LAB3/Documentation/Update.png)
 
  
-
-
- 
 The stored details will be in the Database and we registered as test for all fields i.e.., username, first name, mailId and password
 
 ![](https://github.com/AnushaPalla/CS5551_12-2_labassignments/blob/master/LAB3/Documentation/Database.png)
+
+
+
+Here is the link for the heroku deploy
+
+**HEROKU DEPLOY:**
+http://haunted-cemetery-42459.herokuapp.com/
 
  
